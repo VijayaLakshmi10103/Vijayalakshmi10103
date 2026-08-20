@@ -1,93 +1,89 @@
-# Hi there, I'm Vijaya Lakshmi 👋
+# Salesforce CRUD Web Application
 
-## Software Developer | Python | SQL | Web Development Enthusiast
+A full-stack web application that allows users to authenticate with Salesforce and perform CRUD (Create, Read, Update, Delete) operations on multiple Salesforce standard objects through a single dynamic user interface.
 
-🎓 Electronics & Communication Engineering Graduate
+## 🚀 Live Application
 
-I am passionate about building practical software solutions and continuously improving my programming and problem-solving skills. I enjoy working with Python, SQL, web technologies, and Git while exploring modern software development practices.
+**Frontend:**  
+https://salesforce-crud-app-five.vercel.app
 
----
+**Backend:**  
+https://salesforce-crud-app-9nx7.onrender.com
 
-## 👩‍💻 About Me
+## 📂 GitHub Repository
 
-- 🌱 Currently improving my skills in Python, SQL, Git, and Web Development
-- 💻 Interested in Software Development, Data Analysis, and Technical Support roles
-- 🚀 Passionate about solving real-world problems through technology
-- 🤝 Open to collaborating on beginner-friendly open-source and learning projects
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-- Python
-- SQL
-- C
-
-### Database
-- MySQL
-
-### Web Technologies
-- HTML5
-- CSS3
-
-### Tools & Platforms
-- Git
-- GitHub
-- VS Code
-
-### Other Areas
-- IoT
-- Responsive Web Design
-- Problem Solving
+https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY-NAME
 
 ---
 
-## 🚀 Featured Projects
+# 📌 Project Overview
 
-### 🎓 Student Management System
-**Tech Stack:** Python, MySQL
+This project was developed as a full-stack Salesforce CRUD application.
 
-A CRUD-based application to manage student records using Python and MySQL.
+The application integrates with Salesforce using OAuth 2.0 authentication with PKCE and Salesforce REST APIs.
 
-**Key Features**
-- Add student records
-- Update student information
-- Delete records
-- Search students
-- MySQL database integration
+Users can select a Salesforce object from a central dropdown and dynamically view, create, edit, and delete records.
 
----
+The application supports:
 
-### 🍔 Online Burger Ordering System
+- Account
+- Contact
+- Lead
+- Opportunity
+- Case
 
-**Tech Stack:** HTML, CSS
-
-A responsive website demonstrating front-end web development skills.
-
-**Key Features**
-- Responsive design
-- Menu display
-- Order interface
-- User-friendly layout
+The application also implements pagination and infinite scrolling, loading records in batches of 20.
 
 ---
 
-## 📜 Certifications
+# ✨ Features
 
-- Salesforce Career Journey
-- Python Programming
-- Java Programming
-- Internet of Things (IoT)
-- Web Development
+## 🔐 Salesforce Authentication
 
----
+- Salesforce OAuth 2.0 authentication
+- PKCE (Proof Key for Code Exchange)
+- Secure OAuth authorization flow
+- Session-based storage of PKCE verifier and OAuth state
+- Secure backend handling of Salesforce access tokens
+- Login and logout functionality
+- Authentication status checking
 
-## 📫 Connect With Me
+## 📊 Supported Salesforce Objects
 
-- 💼 LinkedIn: https://www.linkedin.com/in/vijaya-lakshmi-c-0040a823a/
-- 💻 GitHub: https://github.com/vijayalakshmi10103
+The application supports the following Salesforce standard objects:
 
----
+- Account
+- Contact
+- Lead
+- Opportunity
+- Case
 
-⭐ Thank you for visiting my profile!
+## 📝 CRUD Operations
+
+Users can perform:
+
+### Create
+Create new Salesforce records using a dynamic form.
+
+### Read
+Retrieve Salesforce records through the Salesforce REST API.
+
+### Update
+Edit existing Salesforce records.
+
+### Delete
+Delete Salesforce records with confirmation.
+
+## 🔄 Dynamic User Interface
+
+The application dynamically changes based on the selected Salesforce object.
+
+For example:
+
+```text
+Account
+ ├── Name
+ ├── Type
+ ├── Industry
+ ├── Phone
+ └── Website
